@@ -21,10 +21,10 @@ Lightweight tools to run Minecraft servers, ship their setup, and keep every pla
 
 | 제품 | 누구를 위해 | 하는 일 | 상태 |
 | --- | --- | --- | --- |
-| **Dot Server Engine**<br>도트 서버 엔진 | 서버 관리자 | 서버 설치·구동·관리·모니터링·백업·복원을 한 곳에서. 공식 서버를 받아 바로 띄우고, 다른 기기의 브라우저에서도 같은 화면으로 관리 | 개발 중<br>(Windows · Bedrock) |
-| **Dot Publisher**<br>도트 퍼블리셔 | 서버 관리자 | 서버와 클라이언트의 모드·설정을 한 번만 정의하면, 서버용·플레이어용 배포 명세를 함께 만들어 올림 | 기획 |
-| **Dot Launcher**<br>도트 런처 | 플레이어 | 서버가 정한 모드·설정·리소스팩을 자동으로 받아 맞추고 게임을 실행 | 기획 |
-| **Dot Core** | 개발자 | 세 제품이 함께 쓰는 공개 파일 명세(`server-manifest` · `client-manifest` · `distribution`)와 공통 코드 | 명세 v1 초안 |
+| **[Dot Server Engine](https://github.com/Doteuu-Graphics/Doteuu_ServerEngine)**<br>도트 서버 엔진 | 서버 관리자 | 서버 설치·구동·관리·모니터링·백업·복원을 한 곳에서. 공식 서버를 받아 바로 띄우고, 다른 기기의 브라우저에서도 같은 화면으로 관리 | 개발 중<br>(Windows · Bedrock · Java) |
+| **[Dot Publisher](https://github.com/Doteuu-Graphics/Doteuu_Publisher)**<br>도트 퍼블리셔 | 서버 관리자 | 서버와 클라이언트의 모드·설정·공지를 한 번만 정의하면, 서버용·플레이어용 배포 명세를 함께 만들어 GitHub에 올림 | 개발 중 |
+| **[Dot Launcher](https://github.com/Doteuu-Graphics/Doteuu_Launcher)**<br>도트 런처 | 플레이어 | 서버가 정한 모드·설정·리소스팩을 자동으로 받아 맞추고 게임을 실행 | 개발 중<br>(Java) |
+| **[Dot Core](https://github.com/Doteuu-Graphics/Doteuu_Core)** | 개발자 | 세 제품이 함께 쓰는 공개 파일 명세(`server-manifest` · `client-manifest` · `distribution`)와 공통 코드 | 명세 v1 초안 |
 
 ```
              server-manifest.json
@@ -44,7 +44,8 @@ Lightweight tools to run Minecraft servers, ship their setup, and keep every pla
 
 ## 🚧 지금은
 
-모든 제품이 아직 **정식 출시 전**입니다. 저장소는 준비되는 대로 차례로 공개합니다.
+모든 제품이 아직 **정식 출시 전**입니다. 저장소는 모두 공개돼 있고, 첫 정식 버전을 준비하고 있습니다.
+도트 서버 엔진·퍼블리셔·런처는 GPL-3.0(추가 조항 포함), 도트 코어는 MIT 라이선스입니다.
 
 ---
 
